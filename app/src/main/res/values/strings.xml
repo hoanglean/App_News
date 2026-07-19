@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">DoAn</string>
+    <string name="news_detail">Chi tiết bài viết</string>
+    <string name="no_bookmarks">No Bookmarks</string>
+    <string name="retry">Thử lại</string>
+    <string name="no_news">No News</string>
+    <string name="search">Search\n</string>
+    <string name="type_to_search">Type to search</string>
+    <string name="choose_a_theme">Choose a theme\n</string>
+    <string name="cancel">Cancel</string>
+    <string name="apply">Apply</string>
+    <string name="delete_bookmark">Delete bookmark</string>
+    <string name="delete_bookmark_description">Delete bookmark description</string>
+    <string name="delete">Delete</string>
+    <string name="setting">Setting\n</string>
+    <string name="go_back">Go back</string>
+    <string name="theme">Theme</string>
+    <string name="headlines">headline\n</string>
+    <string name="bookmark">bookmark</string>
+    <string name="system_default">system default</string>
+    <string name="light_mode">light mode\n</string>
+    <string name="dark_mode">dark mode</string>
+    <string name="back">back</string>
+    <string name="share_article">share Aricle</string>
+    <string name="open_in_browser">open in browser\n</string>
+    <string name="remove_from_bookmarks">remove from bookmarks</string>
+    <string name="add_to_bookmarks">add to bookmarks</string>
+</resources>
